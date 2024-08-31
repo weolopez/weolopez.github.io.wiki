@@ -1,4 +1,7 @@
 Welcome to the weolopez.github.io wiki!
 
 [[wiki:project|Project]]
+
 https://www.mediawiki.org/wiki/Cheatsheet
+
+https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
